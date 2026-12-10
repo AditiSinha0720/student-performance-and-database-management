@@ -9,7 +9,7 @@ st.set_page_config(page_title="Student Performance Analytics", layout="wide")
 st.title("Student Performance Analytics and Management System")
 
 # Load and clean CSV
-raw = pd.read_csv(raw = pd.read_csv(Path(__file__).parent / "StudentPerformanceFactors.csv"))
+raw = pd.read_csv(Path(__file__).parent / "StudentPerformanceFactors.csv")
 df = raw.copy()
 for col in df.columns:
     if df[col].isna().any():
